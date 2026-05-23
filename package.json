@@ -1,0 +1,14 @@
+{
+  "name": "koinx-reconciliation-service",
+  "version": "1.0.0",
+  "description": "CSV ingestion and transaction reconciliation API",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
